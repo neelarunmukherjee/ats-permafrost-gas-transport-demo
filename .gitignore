@@ -1,0 +1,9 @@
+# run/<name>/: keep only run.sh and the final checkpoint; ignore all other ATS output
+run/*/*
+!run/*/run.sh
+!run/*/checkpoint_final.h5
+
+# Alquimia/PFLOTRAN echo files written next to the .in files
+*.in.out.alquimia
+
+.DS_Store
